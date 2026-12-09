@@ -1,0 +1,120 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "HK",
+  "name": "HK"
+ },
+ "at": "2026-12-09T20:26:26Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 118644,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 10357,
+   "bytes": 899738,
+   "south": 22.0233,
+   "north": 22.2668
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 9818,
+   "bytes": 899778,
+   "south": 22.2667,
+   "north": 22.2818
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 9736,
+   "bytes": 899805,
+   "south": 22.2817,
+   "north": 22.2941
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 9942,
+   "bytes": 899736,
+   "south": 22.294,
+   "north": 22.3102
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 9653,
+   "bytes": 899749,
+   "south": 22.3101,
+   "north": 22.3211
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 9647,
+   "bytes": 899769,
+   "south": 22.321,
+   "north": 22.3332
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 9578,
+   "bytes": 899784,
+   "south": 22.3331,
+   "north": 22.3539
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 9741,
+   "bytes": 899726,
+   "south": 22.3538,
+   "north": 22.3767
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 9843,
+   "bytes": 899721,
+   "south": 22.3766,
+   "north": 22.4104
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 10408,
+   "bytes": 899755,
+   "south": 22.4104,
+   "north": 22.4422
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 10114,
+   "bytes": 899740,
+   "south": 22.4421,
+   "north": 22.4719
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 9807,
+   "bytes": 852015,
+   "south": 22.4718,
+   "north": 23.1077
+  }
+ ],
+ "bytes": 10749316,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 2741,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 2741,
+    "bytes": 245135,
+    "south": 22.159,
+    "north": 22.5654
+   }
+  ],
+  "bytes": 245135
+ },
+ "repository": "civic-perks-osm-hk",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
