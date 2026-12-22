@@ -1,0 +1,74 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "HK",
+  "name": "Hong Kong"
+ },
+ "at": "2026-12-22T10:36:57Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 20460,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 4809,
+   "bytes": 899898,
+   "south": 22.0233,
+   "north": 22.3031
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 4697,
+   "bytes": 899991,
+   "south": 22.303,
+   "north": 22.3322
+  },
+  {
+   "file": "transport/stops/part-0003.json",
+   "count": 5244,
+   "bytes": 899808,
+   "south": 22.3322,
+   "north": 22.3874
+  },
+  {
+   "file": "transport/stops/part-0004.json",
+   "count": 5682,
+   "bytes": 899793,
+   "south": 22.3873,
+   "north": 22.5632
+  },
+  {
+   "file": "transport/stops/part-0005.json",
+   "count": 28,
+   "bytes": 3989,
+   "south": 22.5631,
+   "north": 23.1077
+  }
+ ],
+ "bytes": 3603479,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 2168,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 938,
+    "bytes": 900176
+   },
+   {
+    "file": "transport/routes/part-0002.json",
+    "count": 919,
+    "bytes": 900429
+   },
+   {
+    "file": "transport/routes/part-0003.json",
+    "count": 311,
+    "bytes": 182097
+   }
+  ],
+  "bytes": 1982702,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

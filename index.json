@@ -4,114 +4,123 @@
   "iso": "HK",
   "name": "Hong Kong"
  },
- "at": "2026-12-09T20:26:26Z",
+ "at": "2026-12-22T10:36:57Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 118644,
+ "count": 119075,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 10357,
-   "bytes": 899738,
+   "count": 10355,
+   "bytes": 899763,
    "south": 22.0233,
-   "north": 22.2668
+   "north": 22.2667
   },
   {
    "file": "places/part-0002.json",
-   "count": 9818,
-   "bytes": 899778,
-   "south": 22.2667,
-   "north": 22.2818
+   "count": 9794,
+   "bytes": 899741,
+   "south": 22.2666,
+   "north": 22.2817
   },
   {
    "file": "places/part-0003.json",
-   "count": 9736,
-   "bytes": 899805,
-   "south": 22.2817,
-   "north": 22.2941
+   "count": 9707,
+   "bytes": 899792,
+   "south": 22.2816,
+   "north": 22.2932
   },
   {
    "file": "places/part-0004.json",
-   "count": 9942,
-   "bytes": 899736,
-   "south": 22.294,
-   "north": 22.3102
+   "count": 9968,
+   "bytes": 899908,
+   "south": 22.2931,
+   "north": 22.3095
   },
   {
    "file": "places/part-0005.json",
-   "count": 9653,
-   "bytes": 899749,
-   "south": 22.3101,
-   "north": 22.3211
+   "count": 9617,
+   "bytes": 899753,
+   "south": 22.3094,
+   "north": 22.3206
   },
   {
    "file": "places/part-0006.json",
-   "count": 9647,
-   "bytes": 899769,
-   "south": 22.321,
-   "north": 22.3332
+   "count": 9655,
+   "bytes": 899794,
+   "south": 22.3205,
+   "north": 22.3325
   },
   {
    "file": "places/part-0007.json",
-   "count": 9578,
-   "bytes": 899784,
-   "south": 22.3331,
-   "north": 22.3539
+   "count": 9539,
+   "bytes": 899780,
+   "south": 22.3324,
+   "north": 22.3521
   },
   {
    "file": "places/part-0008.json",
-   "count": 9741,
-   "bytes": 899726,
-   "south": 22.3538,
-   "north": 22.3767
+   "count": 9776,
+   "bytes": 899815,
+   "south": 22.352,
+   "north": 22.3757
   },
   {
    "file": "places/part-0009.json",
-   "count": 9843,
-   "bytes": 899721,
-   "south": 22.3766,
-   "north": 22.4104
+   "count": 9827,
+   "bytes": 899748,
+   "south": 22.3756,
+   "north": 22.4084
   },
   {
    "file": "places/part-0010.json",
-   "count": 10408,
-   "bytes": 899755,
-   "south": 22.4104,
-   "north": 22.4422
+   "count": 10395,
+   "bytes": 899762,
+   "south": 22.4083,
+   "north": 22.4411
   },
   {
    "file": "places/part-0011.json",
-   "count": 10114,
-   "bytes": 899740,
-   "south": 22.4421,
-   "north": 22.4719
+   "count": 10088,
+   "bytes": 899806,
+   "south": 22.4411,
+   "north": 22.4694
   },
   {
    "file": "places/part-0012.json",
-   "count": 9807,
-   "bytes": 852015,
-   "south": 22.4718,
+   "count": 10354,
+   "bytes": 897779,
+   "south": 22.4693,
    "north": 23.1077
   }
  ],
- "bytes": 10749316,
+ "bytes": 10795441,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
   "row": "[id, lat, lon, name, kind]",
   "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
-  "count": 2741,
+  "count": 2755,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 2741,
-    "bytes": 245135,
+    "count": 2755,
+    "bytes": 246582,
     "south": 22.159,
     "north": 22.5654
    }
   ],
-  "bytes": 245135
+  "bytes": 246582
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:36:57Z",
+  "count": 20460,
+  "routes": 2168,
+  "parts": 5,
+  "routeParts": 3,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-hk",
  "repositoryOf": 1,

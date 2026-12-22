@@ -4,8 +4,9 @@ The named places and the cities of **Hong Kong** (HK), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 118,644 places in 12 part(s) of this repository
-- 2,741 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 119,075 places in 12 part(s) of this repository
+- 2,755 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 20,460 transport stops and 2,168 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **1 city**, **20 towns** and 2,720 smaller settlements, 2,741 rows in all:
+The cities and towns this repository names — **1 city**, **20 towns** and 2,734 smaller settlements, 2,755 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
